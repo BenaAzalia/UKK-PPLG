@@ -1,0 +1,11 @@
+:root {
+    --primary: #FE81D4;
+    --secondary: #FAACBF;
+    --accent: #FBC3C1;
+    --background: #FFEABB;
+}
+
+body {
+    background-color: var(--background);
+    color: #1a202c; /* Dark gray for readability */
+}
